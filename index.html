@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloo Puri Express — Fresh, Traditional, & Affordable Meals</title>
+    <meta name="description" content="Why buy Starbucks coffee when you can get a meal for cheaper? Enjoy hot, freshly made Aloo Puri Express, Poha, and Idli starting at just ₹30.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🟡</span>
+                <span class="logo-text">Aloo Puri Express</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#philosophy" class="nav-link">Why Us?</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#menu" class="btn btn-primary nav-btn">Explore Menu</a>
+            </div>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-menu-overlay">
+        <button class="mobile-menu-close" aria-label="Close navigation menu">
+            <i data-lucide="x"></i>
+        </button>
+        <nav class="mobile-nav-links">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#menu" class="mobile-nav-link">Menu</a>
+            <a href="#philosophy" class="mobile-nav-link">Why Us?</a>
+            <a href="#menu" class="btn btn-primary mobile-btn">Explore Menu</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="tagline-badge">
+                        <span class="badge-dot"></span> Fresh & Steaming Hot
+                    </div>
+                    <h1 class="hero-title">
+                        Why buy Starbucks coffee when you can get a <span class="highlight">meal for cheaper?</span>
+                    </h1>
+                    <p class="hero-description">
+                        Ditch the overpriced caffeine and treat yourself to authentic, satisfying, traditional breakfast delicacies. Freshly puffed Aloo Puri, fluffy Poha, and soft steaming Idlis, cooked to perfection daily.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn btn-primary">
+                            <i data-lucide="utensils-crosses"></i> View Menu
+                        </a>
+                        <button class="btn btn-secondary btn-instagram instagram-trigger">
+                            <i data-lucide="instagram"></i> Follow us on Instagram
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">₹30+</span>
+                            <span class="stat-lbl">Pricing Starts At</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-lbl">Fresh & Hygenic</span>
+                        </div>
+                        <div class="stat-line"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">Pure</span>
+                            <span class="stat-lbl">Desi Ghee & Spices</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card-wrapper">
+                        <div class="hero-main-card">
+                            <img src="assets/aloo_puri.png" alt="Steaming Hot Aloo Puri and Potato Curry" class="hero-img">
+                            <div class="hero-card-overlay">
+                                <span class="overlay-tag">Our Bestseller</span>
+                                <h3>Traditional Aloo Puri</h3>
+                                <p>Golden, crispy, and served with rich spiced curry.</p>
+                            </div>
+                        </div>
+                        <!-- Floating Badges -->
+                        <div class="floating-badge badge-1">
+                            <span class="badge-icon">🔥</span>
+                            <div class="badge-text">
+                                <h4>Served Hot</h4>
+                                <p>Straight from the kadhai</p>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <span class="badge-icon">💸</span>
+                            <div class="badge-text">
+                                <h4>Budget Friendly</h4>
+                                <p>Under ₹50 per meal</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Delight in Every Bite</span>
+                    <h2 class="section-title">Explore Our Menu</h2>
+                    <p class="section-desc">Handcrafted traditional meals made with high-quality ingredients, served warm, and priced affordably.</p>
+                </div>
+                <div class="menu-grid">
+                    <!-- Item 1: Aloo Puri -->
+                    <div class="menu-card card-yellow-accent">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/aloo_puri.png" alt="Aloo Puri" class="menu-card-img">
+                            <div class="menu-card-tags">
+                                <span class="card-tag tag-spicy">Spicy</span>
+                                <span class="card-tag tag-popular">Popular</span>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Signature Aloo Puri</h3>
+                                <span class="menu-item-price">₹45</span>
+                            </div>
+                            <p class="menu-item-desc">Crispy, golden-brown puffed puris served with a spicy, aromatic potato curry cooked in traditional spices.</p>
+                            <div class="menu-item-meta">
+                                <span class="meta-detail"><i data-lucide="clock"></i> 5 mins</span>
+                                <span class="meta-detail"><i data-lucide="leaf"></i> Pure Veg</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Poha -->
+                    <div class="menu-card card-yellow-accent">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/poha.png" alt="Poha" class="menu-card-img">
+                            <div class="menu-card-tags">
+                                <span class="card-tag tag-light">Light</span>
+                                <span class="card-tag tag-value">Best Value</span>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Indori Poha</h3>
+                                <span class="menu-item-price">₹30</span>
+                            </div>
+                            <p class="menu-item-desc">Light, fluffy flattened rice seasoned with mustard seeds, turmeric, green chilies, curry leaves, and topped with crunchy sev.</p>
+                            <div class="menu-item-meta">
+                                <span class="meta-detail"><i data-lucide="clock"></i> 3 mins</span>
+                                <span class="meta-detail"><i data-lucide="leaf"></i> Pure Veg</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Idli -->
+                    <div class="menu-card card-yellow-accent">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/idli.png" alt="Steaming Idli" class="menu-card-img">
+                            <div class="menu-card-tags">
+                                <span class="card-tag tag-healthy">Healthy</span>
+                                <span class="card-tag tag-fresh">Fresh</span>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Steaming Soft Idli</h3>
+                                <span class="menu-item-price">₹35</span>
+                            </div>
+                            <p class="menu-item-desc">Soft, pillowy steamed rice cakes served with flavorful sambar and fresh coconut chutney.</p>
+                            <div class="menu-item-meta">
+                                <span class="meta-detail"><i data-lucide="clock"></i> 4 mins</span>
+                                <span class="meta-detail"><i data-lucide="leaf"></i> Pure Veg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison / Philosophy Section -->
+        <section id="philosophy" class="philosophy-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-alt">The Smart Choice</span>
+                    <h2 class="section-title">The Starbucks vs. Local Meal Showdown</h2>
+                    <p class="section-desc">Let's look at the numbers. Fuel your body, keep your savings.</p>
+                </div>
+                <div class="comparison-grid">
+                    <!-- Starbucks Side -->
+                    <div class="comparison-card card-starbucks">
+                        <div class="card-badge badge-dark">The Cafe Way</div>
+                        <div class="comp-icon">☕</div>
+                        <h3>Starbucks Coffee</h3>
+                        <div class="comp-price">₹250+ <span class="per-item">/ cup</span></div>
+                        <ul class="comp-list">
+                            <li><i data-lucide="x-circle" class="icon-x"></i> Pure liquid caffeine and sugars</li>
+                            <li><i data-lucide="x-circle" class="icon-x"></i> Hunger returns in less than an hour</li>
+                            <li><i data-lucide="x-circle" class="icon-x"></i> Burns a hole in your daily budget</li>
+                            <li><i data-lucide="x-circle" class="icon-x"></i> Empty calories, high crash</li>
+                        </ul>
+                    </div>
+
+                    <!-- Versus Divider -->
+                    <div class="vs-divider">VS</div>
+
+                    <!-- Aloo Puri Side -->
+                    <div class="comparison-card card-aloo-puri">
+                        <div class="card-badge badge-yellow">The Desi Way</div>
+                        <div class="comp-icon">🟡</div>
+                        <h3>Aloo Puri Meal</h3>
+                        <div class="comp-price">₹30 - ₹45 <span class="per-item">/ full meal</span></div>
+                        <ul class="comp-list">
+                            <li><i data-lucide="check-circle-2" class="icon-check"></i> Steaming hot, wholesome solid food</li>
+                            <li><i data-lucide="check-circle-2" class="icon-check"></i> Keeps you full and satisfied till afternoon</li>
+                            <li><i data-lucide="check-circle-2" class="icon-check"></i> Get 6 full meals for the price of 1 coffee</li>
+                            <li><i data-lucide="check-circle-2" class="icon-check"></i> Authentic spices, freshly prepared</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="cta-banner">
+                    <div class="cta-banner-content">
+                        <h3>Save More, Eat Better</h3>
+                        <p>Why spend hundreds when your favorite morning start is just a fraction of the cost?</p>
+                    </div>
+                    <div class="cta-banner-action">
+                        <a href="#menu" class="btn btn-primary">Try It Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-icon">🟡</span>
+                    <span class="logo-text">Aloo Puri Express</span>
+                </a>
+                <p class="footer-tagline">Why buy Starbucks coffee when you can get a meal for cheaper?</p>
+                <div class="social-links">
+                    <button class="social-icon instagram-trigger" aria-label="Instagram"><i data-lucide="instagram"></i></button>
+                    <button class="social-icon" aria-label="Twitter"><i data-lucide="twitter"></i></button>
+                    <button class="social-icon" aria-label="Facebook"><i data-lucide="facebook"></i></button>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#hero">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#philosophy">Why Us?</a>
+            </div>
+            <div class="footer-hours">
+                <h4>Opening Hours</h4>
+                <p>Monday - Sunday</p>
+                <p class="highlight-hours">7:00 AM - 1:00 PM</p>
+                <p>Starting early to make your mornings delicious.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Aloo Puri Express. All rights reserved. Made with love for authentic breakfast.</p>
+                <button class="btn btn-secondary btn-sm instagram-trigger">
+                    <i data-lucide="instagram"></i> Follow us on Instagram
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
